@@ -47,19 +47,19 @@ const Footer = () => {
                      <p>We Provide Best and Secure <br /> tours Services</p>
                      <div className="social__link d-flex align-items-center gap-4">
                         <span>
-                           <Link to='https://www.linkedin.com/in/devbyahmad/'>
-                              <i class="ri-linkedin-box-line"></i>
-                           </Link>
+                           <a href="https://www.linkedin.com/in/devbyahmad/" target="_blank" rel="noopener noreferrer">
+                              <i className="ri-linkedin-box-line"></i>
+                           </a>
                         </span>
                         <span>
-                           <Link to='https://github.com/devbyahmad'>
-                              <i class='ri-github-fill'></i>
-                           </Link>
+                           <a href="https://github.com/devbyahmad" target="_blank" rel="noopener noreferrer">
+                              <i className="ri-github-fill"></i>
+                           </a>
                         </span>
                         <span>
-                           <Link to='https://www.facebook.com/devbyahmad/'>
-                              <i class='ri-facebook-circle-line'></i>
-                           </Link>
+                           <a href="https://www.facebook.com/devbyahmad/" target="_blank" rel="noopener noreferrer">
+                              <i className="ri-facebook-circle-line"></i>
+                           </a>
                         </span>
                      </div>
                   </div>
